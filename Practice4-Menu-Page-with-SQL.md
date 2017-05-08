@@ -59,7 +59,7 @@ example : python manage.py check
 
 ### #確認Migration
 
-*python manage.py makemigrations XXXX
+python manage.py makemigrations XXXX
 
 example : python manage.py makemigrations restaurants
 
