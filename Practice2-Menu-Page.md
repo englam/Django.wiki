@@ -16,7 +16,7 @@ TEMPLATE_DIRS = (os.path.join(BASE_DIR, 'templates'),)
 
 from django.shortcuts import render_to_response ------從Django import render_to_response來使用
 
-設定menu模組, 將對應的參數丟到menu.html裡面
+### --設定menu模組, 將對應的參數丟到menu.html裡面
 
 def menu(request):
 
@@ -24,7 +24,9 @@ def menu(request):
 
 	return render_to_response('menu.html',locals())
 
-設定menu模組, 將對應的參數丟到menu2.html裡面
+
+
+### --設定menu2模組, 將對應的參數丟到menu2.html裡面
 
 def menu2(request):
 
