@@ -8,7 +8,7 @@ TEMPLATE_DIRS = (os.path.join(BASE_DIR, 'templates'),)
 裡面有 menu.html 跟 menu2.html
 
 
-**********建立views.py**********
+### **********建立views.py**********
 
 增加模組方法如下:
 
