@@ -17,22 +17,27 @@ url = http://127.0.0.1:8000/
 ### #Create a app
 
 example:
+
 python manage.py startapp restaurents
 
 
 ### #建立templates
 
 建立templates folder在restaurant, 不需要在settings加templates加路徑
+
 在restaurant -> templates把menu and menu2.html 放入
 
 ### #設定settings.py
 
 要把INSTALLED_APPS 加入 restaurents ，因為它是一個app
 
+
 ### #設定urls.py 
 
 要變成這樣
+
 url(r'^menu/', menu),
+
 url(r'^menu2/', menu2),
 
 ### #設定modules.py
@@ -49,6 +54,7 @@ class Food(models.Model):
 python manage.py XXXX
 
 example : python manage.py check 
+
 用來確認model裡的語法是否有錯
 
 ### #確認Migration
@@ -56,6 +62,7 @@ example : python manage.py check
 *python manage.py makemigrations XXXX
 
 example : python manage.py makemigrations restaurants
+
 會確認migration,如果模組有異則產生新的migration,並產生模組
 
 ### #確認更改的Module狀態
@@ -63,6 +70,7 @@ example : python manage.py makemigrations restaurants
 在migration folder裡面可以看到第一次 model as 0001_initial.py
 
 dependencies ==根據XXX 做了異動
+
 operations ==實際模組的運行
 
 ### #Modules to SQL language(將Modules寫入到 sqlite裡面)
@@ -70,6 +78,7 @@ operations ==實際模組的運行
 python manage.py sqlmigrate restaurants XXXX
 
 example : 
+
 python manage.py sqlmigrate restaurants 0001
 
 python manage.py sqlmigrate restaurants 0002
@@ -82,14 +91,17 @@ python manage.py migrate restaurants 0002
 ### #views.py加入modules
 
 from django.shortcuts import render_to_response
+
 from restaurants.models import Restaurant, Food
 
 def menu(request):
+
 	restaurants = Restaurant.objects.all()
 
 	return render_to_response('menu.html',locals())
 
 def menu2(request):
+
 	restaurants = Restaurant.objects.all()
 
 	return render_to_response('menu2.html',locals())
