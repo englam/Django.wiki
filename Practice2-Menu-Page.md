@@ -1,3 +1,5 @@
+### #Django使用帶入參數，用Menu.html當範例
+
 ### #**********開啟project**********
 
 django-admin.py startproject my_menu_site
