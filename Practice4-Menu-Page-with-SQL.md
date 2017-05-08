@@ -5,10 +5,13 @@ django-admin.py startproject my_menu_sql
 ### #Run http server
 
 cd /Documents/python/Django/practices/my_menu_sql
+
 or 
+
 cd my_menu_sql/
 
 python manage.py runserver
+
 url = http://127.0.0.1:8000/
 
 ### #Create a app
