@@ -44,7 +44,7 @@ url = http://127.0.0.1:8000/
 
 
 
-*************Create a app*************
+------------Create a app---------------
 分別建立app
 example:
 python manage.py startapp restaurents
