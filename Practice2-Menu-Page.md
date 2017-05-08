@@ -1,4 +1,4 @@
-## **********開啟project**********
+### #**********開啟project**********
 
 django-admin.py startproject my_menu_site
 
@@ -8,7 +8,7 @@ TEMPLATE_DIRS = (os.path.join(BASE_DIR, 'templates'),)
 裡面有 menu.html 跟 menu2.html
 
 
-### **********建立views.py**********
+### #**********建立views.py**********
 
 增加模組方法如下:
 
@@ -31,7 +31,7 @@ def menu2(request):
 	return render_to_response('menu2.html',locals())
 
 
-**********編輯url.py**********
+### #**********編輯url.py**********
 
 --加入模組如下
 
@@ -45,7 +45,7 @@ url(r'^menu2/', menu2),
 
 
 
-**********run http server**********
+### #**********run http server**********
 
 cd /Documents/python/Django/practices/my_menu
 or 
@@ -55,7 +55,7 @@ python manage.py runserver
 url = http://127.0.0.1:8000/
 
 
-**********測試**********
+### #**********測試**********
 
 Test URL:
 #http://127.0.0.1:8000/menu/
