@@ -50,9 +50,9 @@ url(r'^(\d{1,2})/math5/(\d{1,2})/$',math5),
 *********開啟Http Server*********
 
 run http server使用方法
-cd /Documents/python/Django/practices/my_menu_app
+cd /Documents/python/Django/practices/my_site
 or 
-cd my_menu_app/
+cd my_site/
 
 python manage.py runserver
 url = http://127.0.0.1:8000/
