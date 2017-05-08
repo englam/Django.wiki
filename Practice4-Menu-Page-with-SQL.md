@@ -106,3 +106,10 @@ def menu2(request):
 	restaurants = Restaurant.objects.all()
 
 	return render_to_response('menu2.html',locals())
+
+
+### #確認SQL
+
+可以從sqlite裡面，確認modules是否有被寫入進去
+
+在每個project裡面有都sqlite file (default就建立起來的)
