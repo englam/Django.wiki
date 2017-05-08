@@ -1,3 +1,5 @@
+### #Sqlite的使用方法，用Menu.html當範例
+
 ### #開啟project
 
 django-admin.py startproject my_menu_sql
