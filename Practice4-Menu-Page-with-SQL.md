@@ -84,7 +84,8 @@ python manage.py sqlmigrate restaurants 0001
 python manage.py sqlmigrate restaurants 0002
 
 
-* to database
+To database:
+
 python manage.py migrate restaurants 0002
 
 
