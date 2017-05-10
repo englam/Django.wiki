@@ -1,11 +1,13 @@
-### #*******確認admin module*******
+## 這邊主要說明怎麼設定後台管理系統
+
+### ########確認admin module########
 
 settings.py 裡面，確認django.contrib.admin 是否在裡面
 
 urls.py裡面, 確認 url(r'^admin/', include(admin.site.urls)),
 
 
-### #***********建立admin的資料庫*****************
+### #########建立admin的資料庫########
 
 Steps:
 驗證模型
@@ -59,7 +61,7 @@ password = test
 
 
 
-### #*****register models****
+### ########register models########
 
 將模組註冊，讓後台管理系統，可以控制這些modules
 
@@ -77,7 +79,7 @@ from restaurants.models import Restaurant, Food
 註冊完後，就可以用web的方式 增加 或刪除 餐廳跟菜色
 
 
-### #**********Modules控制使用***********
+### #########Modules控制使用########
 
 編輯 restaurants/admin.py （可參考原始碼）
 list_display = 後台將名稱列出來
