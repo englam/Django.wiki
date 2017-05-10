@@ -1,4 +1,7 @@
-### #####這邊主要是在敘述怎麼用HTTP POST,利用Comment當Example########
+### #這邊主要是在敘述怎麼用HTTP POST,利用Comment當Example
+<br><br>
+
+### # Copy Project
 
 如果要copy project的話, 
 
@@ -7,8 +10,8 @@ settings.py需要自己修改，盡量不要copy
 check wsgi.py 
 
 其他的檔案基本上都可以copy過去， 就可以run了
-
-### ########基本的設定Comment, HTTP POST########
+<br><br>
+### #基本的設定Comment, HTTP POST
 
 1. 增加comment到 urls.py
 
@@ -30,8 +33,8 @@ def comment(request,id): (可以參考原始碼)
 
 http://127.0.0.1:8000/comment/1/
 
-
-### ########Form 的方法設定Comment, HTTP POST########
+<br><br>
+### #Form 的方法設定Comment, HTTP POST
 
 1. 先在restaurants裡面建立 form.py
 
@@ -59,8 +62,8 @@ http://127.0.0.1:8000/comment/1/
 
     http://127.0.0.1:8000/comment2/1/ 用form的寫法 簡潔多了
 
-
-### ########Cookie and Session########
+<br><br>
+### #Cookie and Session
 
 ### #**********Session 自己測試方法********************
 
