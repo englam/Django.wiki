@@ -31,7 +31,7 @@ http://127.0.0.1:8000/restaurants_list/
 這邊也有增加評論的欄位,在views.py 可以找到def comment(request,id): （可參考原始碼）
 <br><br>
 
-### #HTTP POST的用法在 comment的欄位 and comment.html可以看到
+*HTTP POST的用法在 comment的欄位 and comment.html可以看到
 
 <br><br>
 ### #Meta: 
@@ -59,7 +59,7 @@ def menu3(request):
 
 		return HttpResponseRedirect("/restaurants_list/")
 
-
+<br><br>
 ### #Get Method 3
 
 在views.py , 可以看到menu3的 http get用法2
