@@ -6,7 +6,7 @@ settings.py 裡面，確認django.contrib.admin 是否在裡面
 
 urls.py裡面, 確認 url(r'^admin/', include(admin.site.urls)),
 
-
+<br><br>
 ### #建立admin的資料庫<br>
 
 Steps:
@@ -60,7 +60,7 @@ password = test
 
 
 
-
+<br><br>
 ### #register models<br>
 
 將模組註冊，讓後台管理系統，可以控制這些modules
@@ -78,7 +78,7 @@ from restaurants.models import Restaurant, Food
 
 註冊完後，就可以用web的方式 增加 或刪除 餐廳跟菜色
 
-
+<br><br>
 ### #Modules控制使用<br>
 
 編輯 restaurants/admin.py （可參考原始碼）
