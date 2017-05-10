@@ -2,7 +2,7 @@
 
 django-admin.py startproject my_menu_site
 
-
+<br><br>
 ### #*********設定settings*********
 
 在settings.py加入templates folder,為了可以放html檔案進來
@@ -10,7 +10,7 @@ django-admin.py startproject my_menu_site
 TEMPLATE_DIRS = (os.path.join(BASE_DIR, 'templates'),)
 
 
-
+<br><br>
 ### #*********模組*********
 
 建立views.py
@@ -31,7 +31,7 @@ def add(request, a,b):
 
 	return HttpResponse(str(s))
 
-
+<br><br>
 ### #*********加入路徑*********
 
 編輯url.py, 
@@ -57,7 +57,7 @@ url(r'^(\d{1,2})/math4/(\d{1,2})/$',math4),
 url(r'^(\d{1,2})/math5/(\d{1,2})/$',math5),
 
 
-
+<br><br>
 ### #*********開啟Http Server*********
 
 run http server使用方法
@@ -72,7 +72,7 @@ python manage.py runserver
 
 url = http://127.0.0.1:8000/
 
-
+<br><br>
 ### #*********測試*********
 
 Test URL:
