@@ -1,5 +1,5 @@
 **Django開始準備動作**
-
+<br><br>
 # virtual environment a new environment
 
 ### #*************Virtual Environment Installation*************
@@ -14,7 +14,7 @@ example :
 virtualenv test_env
 
 
-
+<br><br>
 ### #*************go to virtual environment*************
 
 source XXXX/bin/activate
@@ -24,22 +24,24 @@ source test_env/bin/activate
 
 
 
-
+<br><br>
 ### #*************leave virtual environment*************
 
 deactivate
 
 
-
+<br><br>
 ### #*************安裝Django , 練習用*************
 
 -練習使用的版本為1.7.1
 pip install Django==1.7.1 
 
+<br><br>
 ### #*************Django開啟project*************
 
 django-admin.py startproject mysite
 
+<br><br>
 ### #*************Run Http Server*************
 
 cd mysite/
@@ -47,7 +49,7 @@ python manage.py runserver
 url = http://127.0.0.1:8000/
 
 
-
+<br><br>
 ### #*************Create a app*************
 
 分別建立app
