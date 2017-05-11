@@ -1,6 +1,8 @@
 ### #使用Django 內建login and logout
 
 <br>
+login.html要放在templates -> registration 目錄底下
+
 一開始用login的設定方法, 修改urls.py
 
 from views import index
@@ -57,3 +59,16 @@ URL= login函式的變量, (應該是accounts/profile/ -----不確定)
 default 會指向admin的logout，所以在urls.py要加上url(r'^admin/', include(admin.site.urls)),
 
 如果要用自己的頁面要去設定，目前這邊沒有設定logout page
+
+
+<br><br>
+### #建立login User方法
+
+sql add user
+
+python manage.py shell
+from django.contrib.auth.models import User
+user = User.objects.create_user('cisco', 'lennon@thebeatles.com', 'cisco')
+user.last_name = 'Lennon'
+user.save()
+exit()
