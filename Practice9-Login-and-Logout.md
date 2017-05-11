@@ -33,3 +33,19 @@ def login(request):
 def index(request):
 
 def logout(request):
+
+### #建立login User方法
+
+sql add user
+
+python manage.py shell
+
+from django.contrib.auth.models import User
+
+user = User.objects.create_user('cisco', 'lennon@thebeatles.com', 'cisco')
+
+user.last_name = 'Lennon'
+
+user.save()
+
+exit()
