@@ -67,8 +67,13 @@ default 會指向admin的logout，所以在urls.py要加上url(r'^admin/', inclu
 sql add user
 
 python manage.py shell
+
 from django.contrib.auth.models import User
+
 user = User.objects.create_user('cisco', 'lennon@thebeatles.com', 'cisco')
+
 user.last_name = 'Lennon'
+
 user.save()
+
 exit()
