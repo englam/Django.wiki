@@ -55,3 +55,9 @@ url = http://127.0.0.1:8000/
 分別建立app
 example:
 python manage.py startapp restaurents
+
+### #指定virtual 為python3
+
+virtualenv Django_TDD_Environment
+
+virtualenv -p python3 Django_TDD_Environment
