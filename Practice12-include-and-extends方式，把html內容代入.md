@@ -1,16 +1,16 @@
-### #使用include and extends方式，把html內容代入 <br>
+## #使用include and extends方式，把html內容代入 <br>
 
-原始的用法：
+### 原始的用法：
 
 1. test.html 是最原始寫入內容的方法
 
 <br><br>
-include的用法:
+### include的用法:
 
 2. test1.html是用include的方法, 它將test1_body.html的內容代入
 
 <br><br>
-extend的用法:
+### extend的用法:
 
 3. test2.html是用extend的方法,把整個test2_final.html的內容代入
    再由test2.html裡面的參數設定要修改的內容
