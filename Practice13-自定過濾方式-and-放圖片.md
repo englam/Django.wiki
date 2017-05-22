@@ -71,7 +71,7 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'assets')
 
 {% load staticfiles %}
 
-<img src="{% static '/static/img/1.jpg' %}">
+"{% static '/static/img/1.jpg' %}"
 
 這邊還需要修改，還沒成功
 
