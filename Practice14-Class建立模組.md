@@ -11,7 +11,7 @@ as_view會轉成dispatch去指定使用指定的方法
 class here2裡面的get，是對應http get的使用
 
 
-
+<br><br>
 ### TemplateView 用法
 
 views.py裡面的 class index2(TemplateView):
