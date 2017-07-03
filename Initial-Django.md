@@ -64,11 +64,11 @@ virtualenv -p python3 Django_TDD_Environment
 
 <br><br>
 ### #*************pyenv with virtualenv*************
-<br>Create virtual env<br>
+<br>*Create virtual env<br><br>
 pyenv virtualenv 3.4.3 englam_test
-<br>Activate<br>
+<br>*Activate<br><br>
 pyenv activate env_name 
-<br>Leave<br>
+<br>*Leave<br><br>
 pyenv deactivate
-<br>Uninstall versions<br>
+<br>*Uninstall versions<br><br>
 pyenv uninstall ttest
