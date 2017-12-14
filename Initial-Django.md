@@ -11,7 +11,10 @@ pip install virtualenv
 virtualenv XXXXXXXX
 
 example : 
-virtualenv test_env
+virtualenv test_env <br>
+
+for python 3 <br>
+virtualenv -p python3 envname
 
 
 <br><br>
