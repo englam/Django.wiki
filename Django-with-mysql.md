@@ -3,6 +3,8 @@ Steps:
 2. Go to Django folder, modify   __init__.py
 
 import pymysql
+
+
 pymysql.install_as_MySQLdb()
 
 
